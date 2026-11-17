@@ -93,3 +93,7 @@ and npm run deploy. The isolated hosting package copies the existing public land
 Original application builds, runtime and Pages recovery stay available. Credentials
 remain in Cloudflare; previews are disabled. Verify with cd cloudflare && npm ci
 && npm run check:deploy. Local services and wallets are not hosted.
+
+## Licensing scope
+
+Original project code and documentation are licensed under the [Apache License, Version 2.0](LICENSE). Third-party dependencies, vendored code, quoted material, data, fonts, media, and other third-party assets retain their respective licenses and rights; this grant does not relicense them. Existing license notices and attribution must be preserved.
